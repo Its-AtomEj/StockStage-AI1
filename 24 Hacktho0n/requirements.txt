@@ -1,3 +1,6 @@
-streamlit
+streamlit>=1.40.0
 yfinance
 google-genai
+requests
+python-dotenv
+pandas
